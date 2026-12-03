@@ -83,7 +83,3 @@ Here are some ideas to get you started:
   <img src="https://github-stats-extended.vercel.app/api?username=FurkanIsmailDMRC&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=FurkanIsmailDMRC&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=FurkanIsmailDMRC&theme=tokyonight" alt="GitHub Streak" />
-</p>
