@@ -62,7 +62,7 @@ Here are some ideas to get you started:
   <a href="https://react.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=react" /></a>
   <a href="https://nodejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs" /></a>
   <a href="https://graphql.org/" target="_blank"><img src="https://skillicons.dev/icons?i=graphql" /></a>
-  <a href="https://playwright.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" /></a>
+  <a href="https://playwright.dev/" target="_blank"><img width="24" height="24" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" /></a>
   <a href="https://git-scm.com/" target="_blank"><img src="https://skillicons.dev/icons?i=git" /></a>
   <a href="https://github.com/" target="_blank"><img src="https://skillicons.dev/icons?i=github" /></a>
   <a href="https://code.visualstudio.com/" target="_blank"><img src="https://skillicons.dev/icons?i=vscode" /></a>
